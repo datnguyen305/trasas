@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.env
+legal_chatbot.db
+legal_chatbot.db-*
+attachfile001 (1)*
+legal_law*
